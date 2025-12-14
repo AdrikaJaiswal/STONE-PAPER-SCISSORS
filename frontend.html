@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STONE-PAPER-SCISSORS</title>
+    <link rel="stylesheet" href="beautify.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Oldenburg&family=Piedra&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1 data-text="STONE - PAPER - SCISSOR">
+        STONE - PAPER - SCISSOR
+    </h1>
+
+    <div class = "choices">
+        <button onclick="playGame('stone')" id = "stoneimg">
+            <img src="./stone.png" alt="Stone">
+        </button>
+        <button onclick="playGame('paper')" id = "paperimg">
+            <img src="./paper.png" alt="Paper">
+        </button>
+        <button onclick="playGame('scissor')" id = "scissorimg">
+            <img src="./scissor.png" alt="Scissor">
+        </button>
+    </div>
+    
+    <div id = "playerDisplay">THY CHOICE:</div>
+    <div id = "computerDisplay">FORTUNE'S CAST:</div>
+
+    <audio id="angelicSound" src="ahhhh-37191.mp3"></audio>
+
+    <div id = "resultDisplay"></div>
+
+    <script src="backend.js"></script>
+</body>
+</html>
